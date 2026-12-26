@@ -1,0 +1,65 @@
+{
+  "manifest_version": "1.0",
+  "slug": "blob-fee-market-windows",
+  "title": "Synthetic Blob Fee Market Windows Dataset",
+  "dataset_version": "1.0.0",
+  "generated_date": "2026-12-26",
+  "supersedes": null,
+  "data_kind": "simulated",
+  "synthetic": true,
+  "generator": {
+    "script": "../generate.py",
+    "seed": 202612261,
+    "formulas": "README.md (Generator section)",
+    "reproducible": true
+  },
+  "rows": {
+    "full": 1800,
+    "sample": 25
+  },
+  "schema": [
+    "id",
+    "l2_network",
+    "regime",
+    "blobs_in_block",
+    "target_blobs",
+    "excess_blob_gas",
+    "blob_base_fee_gwei",
+    "batch_size_kb",
+    "blob_cost_usd",
+    "synthetic"
+  ],
+  "exclusions": [
+    "no real blocks, sequencers, or fee markets",
+    "no real wallets, users, or personal data",
+    "no observed market data \u2014 all values modeled"
+  ],
+  "files": [
+    {
+      "path": "blob-fee-market-windows.csv",
+      "sha256": "7d9d3ec19e7c524bac2e2078b65602e64c1fa11074e231f3fb79297841f9754f",
+      "bytes": 103149
+    },
+    {
+      "path": "blob-fee-market-windows.json",
+      "sha256": "2c6f186cd108fc29ba45607a054a5bdd928a935b5b6bba5561055e224441627e",
+      "bytes": 446829
+    },
+    {
+      "path": "sample/blob-fee-market-windows-sample.csv",
+      "sha256": "af6dea8c569a568b843fb3f37841a4f4466af8b73b3337759fe6a5ea8ec3fe96",
+      "bytes": 1526
+    },
+    {
+      "path": "sample/blob-fee-market-windows-sample.json",
+      "sha256": "329512d71ff18dca491b9eb12ea41c8e70dcb06bfa740aad9c5ed9343bb5414b",
+      "bytes": 6181
+    },
+    {
+      "path": "README.md",
+      "sha256": "16af7fe8137403f9299c4722523bdc57e8bab751f8474774c71951fbdaef9dc7",
+      "bytes": 2188
+    }
+  ],
+  "honesty": "Simulated/modeled data from the seeded generator above; not observations of any real market, wallet, or user."
+}

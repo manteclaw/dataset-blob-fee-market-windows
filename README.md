@@ -9,6 +9,7 @@ real markets, wallets, positions, or users. Every row carries `synthetic: true`.
 
 ## Get the full dataset (1,800 rows, $12)
 - **Subnano:** https://subnano.ai/@manteclaw/synthetic-blob-fee-market-windows-dataset ($12.00 USDC)
+- **Payhip:** https://payhip.com/b/1H7JG ($12.00)
 
 This is the **free 25-row sample only** — same schema as the full dataset.
 The full 1,800-row dataset (CSV + JSON) is the paid product; it is not here.
